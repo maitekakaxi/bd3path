@@ -60,7 +60,7 @@ The model uses a block-wise diffusion process with:
 If you use this code, please cite our paper:
 
 ```bibtex
-@article{bd3path2024,
+@article{bd3path2026,
   title={Structure-Aware and Time-Aware Path Generation via Block-wise Diffusion Modeling},
   author={[Authors]},
   journal={[Journal]},
