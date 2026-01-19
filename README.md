@@ -64,7 +64,7 @@ If you use this code, please cite our paper:
   title={Structure-Aware and Time-Aware Path Generation via Block-wise Diffusion Modeling},
   author={[Authors]},
   journal={[Journal]},
-  year={2024}
+  year={2026}
 }
 ```
 
