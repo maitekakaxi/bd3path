@@ -1,0 +1,28 @@
+# 按小时生成样本的配置
+defaults:
+  - config
+
+# 覆盖模式为采样
+mode: sample_eval
+
+# 采样设置
+sampling:
+  num_sample_batches: 8  # 8 * 64 = 512 samples (稍微多一点以确保有500个)
+  first_hitting: True
+  kv_cache: False
+  nucleus_p: 1.0
+  var_length: False
+  noise_removal: False
+  # 这些路径会在运行时被脚本覆盖
+  logdir:/hourly_samples/paths.csv
+  logdir_t: /hourly_samples/times.csv
+
+
+eval:
+  checkpoint_path: /openwebtext-train/2026.01.14/161524/checkpoints/best.ckpt
+  disable_ema: False
+
+# 采样时的batch sizeloader:
+  eval_batch_size: 64
+  global_batch_size: 64
+  eval_global_batch_size: 64
